@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -27,7 +28,17 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <Script id="zoho-salesiq-init" strategy="beforeInteractive">
+          {`window.$zoho=window.$zoho || {}; $zoho.salesiq=$zoho.salesiq || {ready:function(){}};`}
+        </Script>
+        <Script
+          id="zsiqscript"
+          src="https://salesiq.zohopublic.com/widget?wc=siq83b7f8c0764b32ba7ab0cff4692ea60287a1a286209746418938ceae8331575b"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
