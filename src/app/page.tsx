@@ -126,40 +126,71 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card Cursos e Certificações */}
-          <div className="bg-slate-900/80 border border-slate-800 p-8 rounded-3xl relative flex flex-col justify-between hover:border-indigo-500/50 transition-all shadow-lg">
-            <div>
-              <div className="w-12 h-12 bg-indigo-500/10 border border-indigo-500/20 rounded-2xl flex items-center justify-center text-indigo-400 mb-6">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                </svg>
-              </div>
-              <h3 className="text-2xl font-bold mb-6 text-slate-100">Cursos & Certificações</h3>
+{/* Card Cursos e Certificações */}
+<div className="bg-slate-900/80 border border-slate-800 p-8 rounded-3xl relative flex flex-col justify-between hover:border-indigo-500/50 transition-all shadow-lg">
+  <div>
+    <div className="w-12 h-12 bg-indigo-500/10 border border-indigo-500/20 rounded-2xl flex items-center justify-center text-indigo-400 mb-6">
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+      </svg>
+    </div>
+    <h3 className="text-2xl font-bold mb-6 text-slate-100">Cursos & Certificações</h3>
 
-              <div className="space-y-4">
-                <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
-                  <span className="text-xs font-bold text-indigo-400 uppercase block mb-0.5">Certificação Profissional</span>
-                  <h4 className="font-semibold text-slate-200 text-sm">HCT Associate - Metodologia de Projetos TOTVS</h4>
-                  <p className="text-xs text-slate-500 mt-1">Obtido em: 23/10/2025</p>
-                </div>
+    <div className="space-y-4">
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-indigo-400 uppercase block mb-0.5">Certificação Profissional</span>
+        <h4 className="font-semibold text-slate-200 text-sm">HCT Associate - Metodologia de Projetos TOTVS</h4>
+        <p className="text-xs text-slate-500 mt-1">Obtido em: 23/10/2025</p>
+      </div>
 
-                <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
-                  <span className="text-xs font-bold text-blue-400 uppercase block mb-0.5">Especialização Executiva</span>
-                  <h4 className="font-semibold text-slate-200 text-sm">Workshop de Customer Experience (8h)</h4>
-                  <p className="text-xs text-slate-500 mt-1">TOTVS · 2019</p>
-                </div>
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-blue-400 uppercase block mb-0.5">Gestão de Projetos · PMI</span>
+        <h4 className="font-semibold text-slate-200 text-sm">Free Introduction: Project Management Professional (PMP)®</h4>
+        <p className="text-xs text-slate-500 mt-1">Project Management Institute · Concluído em: 28/10/2026</p>
+      </div>
 
-                <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
-                  <span className="text-xs font-bold text-emerald-400 uppercase block mb-0.5">Competências Técnicas</span>
-                  <p className="text-xs text-slate-300 leading-relaxed mt-1">
-                    Cursos complementares em <strong className="text-slate-200">Modelagem de Dados e SQL</strong>, Lógica de Programação, Algoritmos e Banco de Dados.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-emerald-400 uppercase block mb-0.5">Inteligência Artificial & Transformação Digital</span>
+        <h4 className="font-semibold text-slate-200 text-sm">IA e Transformação Digital (15h)</h4>
+        <p className="text-xs text-slate-500 mt-1">Escola Nacional de Administração Pública (Enap) · Concluído em: 22/09/2026</p>
+      </div>
+
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-emerald-400 uppercase block mb-0.5">Gestão Pública & Governança</span>
+        <h4 className="font-semibold text-slate-200 text-sm">Transferências da União: Visão Geral (15h)</h4>
+        <p className="text-xs text-slate-500 mt-1">Escola Nacional de Administração Pública (Enap) · Concluído em: 22/09/2026</p>
+      </div>
+
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-amber-400 uppercase block mb-0.5">Imersão & Oficinas · CRA-MG</span>
+        <ul className="text-xs text-slate-300 space-y-1.5 mt-1.5">
+          <li>
+            <strong className="text-slate-200">Imersão: Inteligência Artificial Aplicada nas Empresas</strong> (2h) · <span className="text-slate-500">05/11/2026</span>
+          </li>
+          <li>
+            <strong className="text-slate-200">Webinar: Controladoria nos Segmentos de Serviço, Indústria e Comércio</strong> (3h) · <span className="text-slate-500">23/07/2026</span>
+          </li>
+          <li>
+            <strong className="text-slate-200">Oficina: Tecnologia Humanizada — IA e Ferramentas Digitais para Gestores Sêniores</strong> (2h) · <span className="text-slate-500">21/07/2026</span>
+          </li>
+        </ul>
+      </div>
+
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-blue-400 uppercase block mb-0.5">Especialização Executiva</span>
+        <h4 className="font-semibold text-slate-200 text-sm">Workshop de Customer Experience (8h)</h4>
+        <p className="text-xs text-slate-500 mt-1">TOTVS · 2019</p>
+      </div>
+
+      <div className="bg-slate-950/50 p-4 rounded-xl border border-slate-800/80">
+        <span className="text-xs font-bold text-emerald-400 uppercase block mb-0.5">Competências Técnicas</span>
+        <p className="text-xs text-slate-300 leading-relaxed mt-1">
+          Cursos complementares em <strong className="text-slate-200">Modelagem de Dados e SQL</strong>, Lógica de Programação, Algoritmos e Banco de Dados.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
 
 {/* LINHA DO TEMPO / TRAJETÓRIA PROFISSIONAL */}
 <section id="trajetoria" className="py-24 px-6 max-w-5xl mx-auto w-full border-t border-slate-800">
